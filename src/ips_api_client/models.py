@@ -26,7 +26,7 @@ class ValidationErrorResponse(StrictAPIModel):
 
 class PumpStatusResponse(StrictAPIModel):
     is_on: bool
-    current_glucose_value: float | int
+    current_glucose_value: float | int | None = None
     glucose_level: str
     alert_level: str
     bolus_status: str

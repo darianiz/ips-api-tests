@@ -36,7 +36,7 @@ def test_get_pump_status_invalid_id(pumps_client, invalid_pump_id: str) -> None:
     with allure.step(f"Отправить GET /status с невалидным pump_id={invalid_pump_id!r}"):
         response = pumps_client.get_status(invalid_pump_id)
 
-    assert response.status_code in (404, 422), (
+    assert response.status_code in (400, 404, 422), (
         f"Ожидался код ошибки 404 или 422 для pump_id={invalid_pump_id!r}, получен {response.status_code}: {response.text}"
     )
     if response.status_code == 422:

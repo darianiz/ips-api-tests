@@ -5,3 +5,6 @@ __pycache__/
 allure-results/
 .idea/
 .env
+
+allure-results/
+allure-report/

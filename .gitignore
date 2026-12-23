@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+allure-results/
+.idea/
+.env
+
+allure-results/
+allure-report/
